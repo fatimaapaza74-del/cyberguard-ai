@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CyberGuard AI</title>
+
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            background:#f4f6f9;
+            margin-top:50px;
+        }
+
+        h1{
+            color:#1a73e8;
+        }
+
+        p{
+            font-size:18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CyberGuard AI</h1>
+
+    <p>
+        Asistente virtual inteligente para la prevención de amenazas y riesgos de ciberseguridad.
+    </p>
+
+    <df-messenger
+      intent="WELCOME"
+      chat-title="CyberGuardAI"
+      agent-id="bf1c4ffa-ec96-44a0-97c7-59e4206f67b8"
+      language-code="es">
+    </df-messenger>
+
+</body>
+</html>
